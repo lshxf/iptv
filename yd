@@ -20,17 +20,17 @@ CCTV17,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236200/index
 CCTV5+,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236306/index.m3u8$手搓移动源
 CCTV4K,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/1/index.m3u8?fmt=ts2hls$2160p
 CCTV高尔夫网球,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232630/1/index.m3u8?fmt=ts2hls$手搓移动源
-CCTV-8K超高清,http://198.204.228.26/live/cctv8k.m3u8
-CCTV-电视指南,http://198.204.228.26/live/dszn.m3u8
+CCTV8K,http://198.204.228.26/live/cctv8k.m3u8
+CCTV电视指南,http://198.204.228.26/live/dszn.m3u8
 CCTV第一剧场,http://198.204.228.26/live/dyjc.m3u8
-CCTV-风云剧场,http://198.204.228.26/live/fyjc.m3u8
-CCTV-风云音乐,http://198.204.228.26/live/fyyy.m3u8
-CCTV-风云足球,http://198.204.228.26/live/fyzq.m3u8
-CCTV-高尔夫网球,http://198.204.228.26/live/gefwq.m3u8
-CCTV-兵器科技,http://198.204.228.26/live/gfjs.m3u8
-CCTV-世界地理,http://198.204.228.26/live/sjdl.m3u8
-CCTV-怀旧剧场,http://198.204.228.26/live/hjjc.m3u8
-CCTV-央视台球,http://198.204.228.26/live/ystq.m3u8
+CCTV风云剧场,http://198.204.228.26/live/fyjc.m3u8
+CCTV风云音乐,http://198.204.228.26/live/fyyy.m3u8
+CCTV风云足球,http://198.204.228.26/live/fyzq.m3u8
+CCTV高尔夫网球,http://198.204.228.26/live/gefwq.m3u8
+CCTV兵器科技,http://198.204.228.26/live/gfjs.m3u8
+CCTV世界地理,http://198.204.228.26/live/sjdl.m3u8
+CCTV怀旧剧场,http://198.204.228.26/live/hjjc.m3u8
+CCTV央视台球,http://198.204.228.26/live/ystq.m3u8
 
 CHC家庭影院,http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
 CHC动作电影,http://61.162.52.6:8088/newlive/live/hls/61/live.m3u8
